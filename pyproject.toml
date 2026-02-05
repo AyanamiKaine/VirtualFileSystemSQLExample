@@ -1,5 +1,5 @@
 [project]
-name = "sqlite-vfs"
+name = "stella-sqlite-vfs"
 version = "1.0.0"
 description = "A production-ready, SQLite-backed virtual file system with layering support for Python applications and game engines"
 readme = "README.md"
